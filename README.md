@@ -7,4 +7,4 @@ Uludağ üniversitesi Bilgisayar mühendiliği 1. sınıf öğrencisiyim
 - Topluluklarda aktif görev almaya çalışıyorum.
 - Teknofest tübitak gibi yarışmalarda kayda değer derecelerim var.
 
-(Murtaza hocam maalesef yazacak başka bir şeyim yok)
+(Murtaza hocam maalesef yazacak başka bir şeyim yok hakkınızı helal edin 80 verseniz yeter)
